@@ -1,4 +1,4 @@
-# UNIT Pulsar RP2350A Examples v1.4.0
+# UNIT Pulsar RP2350A Examples v1.5.0
 
 Included examples:
 
@@ -16,12 +16,16 @@ Included examples:
 - 07_PSRAM/PSRAM_Test
 - 08_Web/USBWebTuner (new in 1.4.0)
 - 08_Web/USBWebIMU (new in 1.4.0)
+- 08_Web/USBWebSoundMeter (new in 1.5.0)
 - 09_IMU/IMU_Serial (new in 1.4.0)
 - 09_IMU/BubbleLevel (new in 1.4.0)
+- 10_MIDI/Shaker (new in 1.5.0)
+- 10_MIDI/AirDrums (new in 1.5.0)
+- 10_MIDI/TiltEffects (new in 1.5.0)
 
 Notes:
-- NeoPixelEffects, USBCardReader, USBWebTuner and BubbleLevel use the
-  Adafruit NeoPixel library.
+- NeoPixelEffects, USBCardReader, USBWebTuner, USBWebSoundMeter,
+  BubbleLevel and the 10_MIDI examples use the Adafruit NeoPixel library.
 - USBMicrophone turns the board into a driverless USB microphone
   (on-board ICS-41350 PDM mic). The computer selects 16, 24, 44.1 or 48 kHz
   and sets the input level (-20 dB .. +30 dB).
@@ -37,6 +41,16 @@ Notes:
   own web page at http://192.168.7.1 (no driver needed on Windows 11,
   macOS or Linux): a chromatic tuner with the on-board microphone, and a
   live view of the BMI270 motion sensor.
-- IMU_Serial, BubbleLevel and USBWebIMU need the SparkFun BMI270 Arduino
-  Library.
+- USBWebSoundMeter is a sound level meter on the same USB network page,
+  laid out like a handheld meter: dBA and dBZ, FAST/SLOW, MAX/MIN, Leq
+  and the last 30 s. The NeoPixels work as a VU meter. It is approximate,
+  not certified; the page has a calibration control.
+- The 10_MIDI examples make the board a driverless USB MIDI instrument
+  ("Pulsar MIDI"): Shaker (shake it like maracas), AirDrums (the board is
+  a drumstick: snare, hi-hat, cymbal, tom and kick) and TiltEffects (tilt
+  it to move filter, wah and volume). They work with any music program,
+  or with the Pulsar MIDI web page, which plays them in the browser:
+  https://unit-electronics-mx.github.io/pulsar-rp2350-midi/
+- IMU_Serial, BubbleLevel, USBWebIMU and the 10_MIDI examples need the
+  SparkFun BMI270 Arduino Library.
 - Examples are intended for the UNIT Pulsar RP2350A board definition.
