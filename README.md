@@ -10,6 +10,19 @@ Version **3.0.0** introduces support for the **UNIT Pulsar RP2350A**, while main
 
 ---
 
+## What's New in 3.2.2
+
+- **UNIT_Pulsar library 1.5.0**, new examples:
+  - `08_Web/USBWebSoundMeter`: sound level meter with its own web page,
+    over USB, laid out like a handheld meter (dBA/dBZ, FAST/SLOW, MAX/MIN,
+    Leq); the NeoPixels work as a VU meter.
+  - `10_MIDI/Shaker`, `10_MIDI/AirDrums` and `10_MIDI/TiltEffects`: the
+    Pulsar as a driverless USB MIDI instrument, played with the BMI270
+    motion sensor. They work with any music program or with the Pulsar
+    MIDI web page: https://unit-electronics-mx.github.io/pulsar-rp2350-midi/
+
+---
+
 ## What's New in 3.2.1
 
 - **Pulsar RP2350A Sense USB ID:** the board now uses its own USB product ID,
@@ -49,7 +62,7 @@ This package is based on the **Arduino-Pico 6.0.0** core developed and maintaine
 
 UNIT Electronics extends the upstream project with board definitions, pin mappings, memory configurations, and hardware-specific support for UNIT Electronics RP2040 and RP2350 boards.
 
-**UNIT Electronics Package:** 3.2.1  
+**UNIT Electronics Package:** 3.2.2  
 **Arduino-Pico Base:** 6.0.0
 
 For complete information about the underlying Arduino core:
